@@ -12,7 +12,7 @@ Supported targets, limited by what upstream packaging defines:
 
 | Platform | Target | Runner | Installer |
 | --- | --- | --- | --- |
-| macOS Apple silicon | `mac-arm64` | `macos-14` | `.dmg` |
+| macOS Apple silicon | `mac-arm64` | `macos-15` | `.dmg` |
 | Windows x64 | `win-x64` | `windows-latest` | `.exe` |
 | macOS Intel | — | — | no free Intel runner; cross-build fails the runtime smoke test |
 | Linux | — | — | not supported upstream |

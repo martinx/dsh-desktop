@@ -89,7 +89,7 @@ jobs:
       matrix:
         include:
           - platform: mac-arm64
-            runner: macos-14
+            runner: macos-15
             script: package:desktop:mac:arm64:unsigned
           - platform: win-x64
             runner: windows-latest
